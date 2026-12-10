@@ -23,15 +23,7 @@ function reliabilityItems(): array
 
 function reliabilityImage(string $key): string
 {
-    $known = in_array($key, ['engineering','plant','oil','learning'], true) || isset(reliabilityItems()[$key]);
-    return 'assets/images/services/'.($known ? $key : 'engineering').'.jpg';
-}
-
-function reliabilityPhotoCredit(string $key): ?array
-{
-    static $credits;
-    if ($credits === null) $credits = json_decode(file_get_contents(__DIR__.'/../config/reliability-photos.json'), true, 512, JSON_THROW_ON_ERROR);
-    return $credits[$key] ?? null;
+    return 'assets/images/services/'.(in_array($key, ['engineering','plant','oil','learning'], true) ? $key : 'engineering').'.jpg';
 }
 
 function reliabilityUrl(array $item): string { return 'service.php?slug='.rawurlencode($item['slug']); }

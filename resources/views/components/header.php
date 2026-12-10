@@ -26,7 +26,7 @@ $trainingLinks = ['Beranda' => $sectionUrl('home'), 'Program Pelatihan' => $sect
   <link rel="stylesheet" href="assets/css/modern.css?v=refinery-autoplay-3">
   <link rel="stylesheet" href="assets/css/portal.css?v=portal-1">
   <link rel="stylesheet" href="assets/css/interactions.css?v=20261109-1">
-  <link rel="stylesheet" href="assets/css/reliability.css?v=service-photos-4">
+  <link rel="stylesheet" href="assets/css/reliability.css?v=nav-clean-3">
   <script src="assets/js/reliability-nav.js?v=reliability-1" defer></script>
   <script src="assets/js/portal.js?v=portal-1" defer></script>
 </head>

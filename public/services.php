@@ -22,7 +22,7 @@ require __DIR__.'/../resources/views/components/header.php';
     <section class="service-catalog-group"><div class="service-group-heading"><p class="service-eyebrow"><?= e($category['title']) ?></p><h2><?= e($groupTitle) ?></h2></div>
     <div class="service-card-grid">
       <?php foreach (reliabilityItems() as $item): if ($item['category'] !== $reliabilityCategory || $item['group'] !== $group) continue; ?>
-      <article class="service-card"><a class="service-card-main" href="<?= e(reliabilityUrl($item)) ?>"><div class="service-card-photo"><img src="<?= e(reliabilityImage($item['image'])) ?>" alt="<?= e($item['image_alt'] ?? $item['title']) ?>" width="1200" height="900" loading="lazy"></div><div class="service-card-copy"><h3><?= e($item['title']) ?></h3><p><?= e($item['subtitle']) ?></p><span class="service-card-action">Jelajahi detail</span></div></a><?php $photoCredit = reliabilityPhotoCredit($item['image']); require __DIR__.'/../resources/views/components/service-photo-credit.php'; ?></article>
+      <a class="service-card" href="<?= e(reliabilityUrl($item)) ?>"><div class="service-card-photo"><img src="<?= e(reliabilityImage($item['image'])) ?>" alt="Ilustrasi bidang <?= e($item['title']) ?>" width="1200" height="800" loading="lazy"></div><div class="service-card-copy"><h3><?= e($item['title']) ?></h3><p><?= e($item['subtitle']) ?></p><span class="service-card-action">Jelajahi detail</span></div></a>
       <?php endforeach; ?>
     </div></section>
   <?php endforeach; ?>

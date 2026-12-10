@@ -12,7 +12,6 @@ Website pelatihan industri berbasis PHP 8, MySQL, PDO, Tailwind CSS, dan JavaScr
 
 ## Deployment
 
-- Konfigurasi Docker + Caddy untuk VPS JCP tersedia di [`deploy/README.md`](deploy/README.md), bersama contoh Docker Compose dan reverse proxy.
 - Atur document root situs ke folder `public/`. Folder `config/`, `database/`, dan `resources/` harus tetap berada satu tingkat di atas `public/` dan tidak dapat diakses langsung melalui web.
 - Gunakan PHP 8.1+ dengan ekstensi `pdo_mysql` dan `mbstring`, serta MySQL 8+/MariaDB yang mendukung InnoDB dan `utf8mb4`.
 - Minta admin database membuat database aplikasi, lalu impor `database/schema.sql` ke database tersebut. Untuk database lama, jalankan `database/add-training-batches.sql`.
